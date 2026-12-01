@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# note data (your notes live here, not in this repo)
+/data
+.env.local
